@@ -1,0 +1,14 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace InheritanceExample.Models
+{
+    internal class PartTimeEmployee : Employee
+    {
+        public double HoureRate { get; set; }
+        public int NumberOfSalary { get; set; }
+    }
+}
